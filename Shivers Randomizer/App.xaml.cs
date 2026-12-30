@@ -3562,12 +3562,13 @@ public partial class App : Application
 
             if (tempAddress2 != UIntPtr.Zero)
             {
-                real925ScriptLocated = true;
+                
                 for (int i = 0; i < scriptsFound.Count; i++)
                 {
                     if (scriptsFound[i].Item1 == 925)
                     {
                         // Tuple is immutable so just add another entry and use that instead
+                        real925ScriptLocated = true;
                         scriptsFound.Add(Tuple.Create(925000, tempAddress2));
                         break;
                     }
